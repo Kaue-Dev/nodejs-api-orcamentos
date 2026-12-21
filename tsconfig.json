@@ -1,0 +1,16 @@
+{
+  "extends": "@tsconfig/recommended/tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src", // Diretório dos arquivos TypeScript
+    "outDir": "lib", // Diretório de saída dos arquivos compilados
+    "sourceMap": true, // Gera mapas de origem para facilitar a depuração
+    "noImplicitAny": true, // Sinaliza tipos any implícitos
+    "noImplicitReturns": true, // Verifica se todos os caminhos da função retornam um valor
+    "noEmitOnError": true, // Impede a geração de arquivos quando há erros de compilação
+    "strictNullChecks": true, // Verifica o uso de null e undefined
+    "noUnusedLocals": true // Sinaliza variáveis locais não utilizadas
+  },
+  "compileOnSave": true,
+  "include": ["src/**/*"],
+  "exclude": ["**/*.spec.ts"]
+}
